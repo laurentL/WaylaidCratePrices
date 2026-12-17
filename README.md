@@ -20,3 +20,5 @@ Lots (Auctionator)              30 Favor  7s 79c per Favor
 The crate data (30 crates, 248682-248713) comes from the Forever client's item data.
 
 Tests: `sh tests/run.sh` (Lua 5.1).
+
+License: GPL-2.0 (see LICENSE).

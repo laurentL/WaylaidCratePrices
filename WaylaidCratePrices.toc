@@ -5,6 +5,7 @@
 ## Notes-frFR: Dans l'infobulle de chaque caisse détournée, le prix de chaque lot qui la remplit selon Auctionator, du moins cher au plus cher, moins ce que tu as déjà. /caisses liste les caisses de tes sacs.
 ## IconTexture: Interface\Icons\INV_Crate_02
 ## Author: llabatut
+## X-License: GPL-2.0
 ## Version: 0.1.0
 ## OptionalDeps: Auctionator
 ## Category: Professions
