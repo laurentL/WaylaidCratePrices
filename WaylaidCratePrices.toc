@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Waylaid Crate Prices
+## Title-frFR: Caisses détournées - prix HV
+## Notes: On each Waylaid Crate's tooltip, what every lot that fills it costs at Auctionator's price, cheapest first, minus what you already hold. /crates lists the crates in your bags.
+## Notes-frFR: Dans l'infobulle de chaque caisse détournée, le prix de chaque lot qui la remplit selon Auctionator, du moins cher au plus cher, moins ce que tu as déjà. /caisses liste les caisses de tes sacs.
+## IconTexture: Interface\Icons\INV_Crate_02
+## Author: llabatut
+## Version: 0.1.0
+## OptionalDeps: Auctionator
+## Category: Professions
+## Category-frFR: Métiers
+
+Locales.lua
+Data.lua
+WaylaidCratePrices.lua
