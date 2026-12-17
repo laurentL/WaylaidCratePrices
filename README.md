@@ -14,8 +14,11 @@ Lots (Auctionator)              30 Favor  7s 79c per Favor
   comes first, in blue with a check mark and "in stock", and shows what the whole lot is worth.
 - The price is Auctionator's (`Auctionator.API.v1`): run a scan at the auction house to
   refresh it. Its age shows when it is two days old or more.
-- `/caisses` (or `/crates`) lists the crates in your bags with their cheapest lot.
+- `/crates` (or `/caisses`) lists the crates in your bags with their cheapest lot.
 - `~` before the Favor: an estimated amount.
+
+Languages: English, French, German, Spanish (Spain and Mexico), Italian, Portuguese, Russian,
+Korean, Simplified and Traditional Chinese. Item names come from the game.
 
 The crate data (30 crates, 248682-248713) comes from the Forever client's item data.
 

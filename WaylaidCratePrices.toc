@@ -1,8 +1,16 @@
 ## Interface: 16001
 ## Title: Waylaid Crate Prices
-## Title-frFR: Caisses détournées - prix HV
 ## Notes: On each Waylaid Crate's tooltip, what every lot that fills it costs at Auctionator's price, cheapest first, minus what you already hold. /crates lists the crates in your bags.
-## Notes-frFR: Dans l'infobulle de chaque caisse détournée, le prix de chaque lot qui la remplit selon Auctionator, du moins cher au plus cher, moins ce que tu as déjà. /caisses liste les caisses de tes sacs.
+## Notes-frFR: Dans l'infobulle de chaque caisse détournée, le prix de chaque lot qui la remplit selon Auctionator, du moins cher au plus cher, moins ce que tu as déjà. /crates liste les caisses de tes sacs.
+## Notes-deDE: Im Tooltip jeder abgefangenen Kiste, was jede Füllung zum Auctionator-Preis kostet, die günstigste zuerst, abzüglich dessen, was du schon hast. /crates listet die Kisten in deinen Taschen.
+## Notes-esES: En el tooltip de cada caja interceptada, lo que cuesta cada lote que la llena al precio de Auctionator, del más barato al más caro, menos lo que ya tienes. /crates lista las cajas de tus bolsas.
+## Notes-esMX: En el tooltip de cada caja interceptada, lo que cuesta cada lote que la llena al precio de Auctionator, del más barato al más caro, menos lo que ya tienes. /crates lista las cajas de tus bolsas.
+## Notes-itIT: Nel tooltip di ogni cassa intercettata, quanto costa ogni lotto che la riempie al prezzo di Auctionator, dal più economico, meno ciò che hai già. /crates elenca le casse nelle borse.
+## Notes-ptBR: Na dica de cada caixa interceptada, quanto custa cada lote que a preenche pelo preço do Auctionator, do mais barato ao mais caro, menos o que você já tem. /crates lista as caixas das suas bolsas.
+## Notes-ruRU: В подсказке каждого перехваченного ящика — цена каждого набора для его заполнения по данным Auctionator, от самого дешёвого, за вычетом того, что у вас уже есть. /crates — ящики в ваших сумках.
+## Notes-koKR: 탈취된 상자마다 툴팁에 상자를 채우는 각 구성의 Auctionator 가격을 싼 순서로 보여 주며, 이미 가진 것은 빼고 계산합니다. /crates: 가방 속 상자 목록.
+## Notes-zhCN: 在每个被劫货箱的鼠标提示中，按 Auctionator 价格从低到高列出填满它的每种方案的花费，并扣除你已有的物品。/crates 列出背包里的货箱。
+## Notes-zhTW: 在每個被劫貨箱的滑鼠提示中，依 Auctionator 價格由低到高列出填滿它的每種方案的花費，並扣除你已有的物品。/crates 列出背包裡的貨箱。
 ## IconTexture: Interface\Icons\INV_Crate_02
 ## Author: llabatut
 ## X-License: GPL-2.0
@@ -10,6 +18,15 @@
 ## OptionalDeps: Auctionator
 ## Category: Professions
 ## Category-frFR: Métiers
+## Category-deDE: Berufe
+## Category-esES: Profesiones
+## Category-esMX: Profesiones
+## Category-itIT: Professioni
+## Category-ptBR: Profissões
+## Category-ruRU: Профессии
+## Category-koKR: 전문 기술
+## Category-zhCN: 专业
+## Category-zhTW: 專業
 
 Locales.lua
 Data.lua

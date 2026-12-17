@@ -1,7 +1,9 @@
 -- Minimal WoW API to load the addon outside the game and check its tooltip lines.
 local root = arg[1] or "."
 local fails = 0
-local function check(cond, msg) if not cond then fails = fails + 1; print("FAIL: " .. msg) end end
+-- smoke (third argument): only runs every path in that language, the text checks are French
+local smoke = arg[3] == "smoke"
+local function check(cond, msg) if not cond and not smoke then fails = fails + 1; print("FAIL: " .. msg) end end
 
 local locale = arg[2] or "frFR"
 function GetLocale() return locale end
@@ -31,7 +33,7 @@ local hooks = {}
 Enum = { TooltipDataType = { Item = 0 } }
 TooltipDataProcessor = { AddTooltipPostCall = function(kind, fn) hooks[#hooks + 1] = fn end }
 local printed = {}
-function print(s) printed[#printed + 1] = s end
+function print(s) assert(type(s) == "string"); printed[#printed + 1] = s end
 
 local ns = {}
 for _, f in ipairs({ "Locales.lua", "Data.lua", "WaylaidCratePrices.lua" }) do
@@ -50,6 +52,8 @@ end
 -- Expert Ingots: 20 mithril (1169 each) / 15 steel, 5 held (9460 each) / 10 gold (14150 each)
 local t = Tip()
 hooks[1](t, { id = 248709 })
+-- the hook runs under pcall: an error would only leave the tooltip short, in any language
+assert(#t.lines == 5, "tooltip lines: " .. #t.lines)
 local out = table.concat(t.lines, "\n")
 check(t.lines[2]:find("30 Faveur", 1, true), "favor header: " .. t.lines[2])
 check(t.lines[3]:find("^> 20 × Barre de mithril | 2g 33s 80c  il y a 4 j"), "cheapest first, with age: " .. t.lines[3])
@@ -106,4 +110,4 @@ check(n == 30, "30 crates, got " .. n)
 
 io.write(out, "\n")
 if fails > 0 then io.stderr:write(fails .. " failure(s)\n") os.exit(1) end
-io.stderr:write("mock " .. locale .. " OK\n")
+io.stderr:write("mock " .. locale .. (smoke and " (smoke)" or "") .. " OK\n")

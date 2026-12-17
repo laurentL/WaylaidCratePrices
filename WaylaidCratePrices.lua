@@ -3,7 +3,7 @@ local L = ns.L
 
 -- Waylaid Crates: each crate is filled with ONE of its lots (Data.lua). On the crate's
 -- tooltip, every lot with what it still costs at Auctionator's price once what you hold
--- (bags and bank) is taken off, cheapest first; /caisses lists the crates in your bags.
+-- (bags and bank) is taken off, cheapest first; /crates lists the crates in your bags.
 
 local CALLER = ADDON
 local GREEN, GREY, WHITE, ORANGE, BLUE = { 0.25, 1, 0.25 }, { 0.6, 0.6, 0.6 }, { 1, 1, 1 }, { 1, 0.6, 0.2 }, { 0.4, 0.8, 1 }
@@ -131,7 +131,7 @@ local function HookTooltips()
     end
 end
 
--- /caisses: the crates in your bags and their cheapest lot
+-- /crates: the crates in your bags and their cheapest lot
 local function BagCrates()
     local found, order = {}, {}
     local C = C_Container
@@ -168,8 +168,8 @@ function ns.Report()
     end
 end
 
-SLASH_WAYLAIDCRATEPRICES1 = "/caisses"
-SLASH_WAYLAIDCRATEPRICES2 = "/crates"
+SLASH_WAYLAIDCRATEPRICES1 = "/crates"
+SLASH_WAYLAIDCRATEPRICES2 = "/caisses"
 SlashCmdList.WAYLAIDCRATEPRICES = function() ns.Report() end
 
 local boot = CreateFrame("Frame")
